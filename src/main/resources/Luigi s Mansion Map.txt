@@ -1,0 +1,15 @@
+# Luigi's Mansion Map
+
+## Area 1
+Foyer - Downstairs
+Foyer - upstairs
+Parlor
+Anterroom
+Wardrobe Room
+Balcony
+Living Quarters
+Study
+Master Bedroom
+Nursery
+The Twin's Room
+
